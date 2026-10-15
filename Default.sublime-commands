@@ -18,7 +18,7 @@
         "args":
         {
             "base_file": "${packages}/RTL Preview/Example.sublime-keymap",
-            "default": "[\n\t$0\n]\n"
+            "user_file": "${packages}/User/Default (${platform}).sublime-keymap"
         }
     }
 ]
